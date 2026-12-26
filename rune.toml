@@ -1,0 +1,5 @@
+[bundle]
+name = "Quickstart Rune"
+id = "dev.fastforge.quickstart-rune"
+icon = "assets/icon.png"
+min_macos = "13.0"
